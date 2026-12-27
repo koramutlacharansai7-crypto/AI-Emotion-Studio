@@ -1,0 +1,4 @@
+Model,Accuracy (%)
+Naive Bayes,72.6
+Logistic Regression,84.8
+SVM,88.3
